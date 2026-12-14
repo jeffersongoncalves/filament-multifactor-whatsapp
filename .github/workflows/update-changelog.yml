@@ -17,7 +17,7 @@ jobs:
         with:
           # Full history so the release date can be read from the tag.
           fetch-depth: 0
-          # Create releases with `--target <branch>` (e.g. 2.x), never a commit SHA.
+          # Create releases with `--target <branch>` (e.g. 3.x), never a commit SHA.
           ref: ${{ github.event.release.target_commitish }}
 
       - name: Extract release date from git tag
