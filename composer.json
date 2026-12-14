@@ -1,75 +1,75 @@
 {
-  "name": "jeffersongoncalves/filament-multifactor-whatsapp",
-  "description": "Filament 5 multi‑factor authentication via WhatsApp one‑time codes, with optional Evolution API connector integration.",
-  "keywords": [
-    "jeffersongoncalves",
-    "laravel",
-    "filament",
-    "filament-plugin",
-    "mfa",
-    "2fa",
-    "two-factor",
-    "multi-factor",
-    "whatsapp",
-    "otp",
-    "one-time-code",
-    "authentication",
-    "filament-multifactor-whatsapp",
-    "evolution-api",
-    "whatsapp-connector"
-  ],
-  "homepage": "https://github.com/jeffersongoncalves/filament-multifactor-whatsapp",
-  "license": "MIT",
-  "authors": [
-    {
-      "name": "Jefferson Gonçalves",
-      "email": "gerson.simao.92@gmail.com",
-      "role": "Developer"
-    }
-  ],
-  "require": {
-    "php": "^8.2",
-    "filament/filament": "^5.3",
-    "spatie/laravel-package-tools": "^1.14.0",
-    "wallacemartinss/filament-whatsapp-conector": "^2.0"
-  },
-  "require-dev": {
-    "larastan/larastan": "^3.0",
-    "laravel/pint": "^1.21",
-    "orchestra/testbench": "^10.0|^11.0",
-    "pestphp/pest": "^3.0|^4.0",
-    "pestphp/pest-plugin-laravel": "^3.0|^4.0"
-  },
-  "autoload": {
-    "psr-4": {
-      "JeffersonGoncalves\\Filament\\MultiFactorWhatsApp\\": "src"
-    }
-  },
-  "autoload-dev": {
-    "psr-4": {
-      "JeffersonGoncalves\\Filament\\MultiFactorWhatsApp\\Tests\\": "tests"
-    }
-  },
-  "scripts": {
-    "post-autoload-dump": "@php ./vendor/bin/testbench package:discover --ansi",
-    "analyse": "vendor/bin/phpstan analyse",
-    "format": "vendor/bin/pint",
-    "test": "vendor/bin/pest"
-  },
-  "config": {
-    "sort-packages": true,
-    "allow-plugins": {
-      "pestphp/pest-plugin": true,
-      "phpstan/extension-installer": true
-    }
-  },
-  "extra": {
-    "laravel": {
-      "providers": [
-        "JeffersonGoncalves\\Filament\\MultiFactorWhatsApp\\MultiFactorWhatsAppServiceProvider"
-      ]
-    }
-  },
-  "minimum-stability": "dev",
-  "prefer-stable": true
+    "name": "jeffersongoncalves/filament-multifactor-whatsapp",
+    "description": "Filament 5 multi‑factor authentication via WhatsApp one‑time codes, with optional Evolution API connector integration.",
+    "keywords": [
+        "jeffersongoncalves",
+        "laravel",
+        "filament",
+        "filament-plugin",
+        "mfa",
+        "2fa",
+        "two-factor",
+        "multi-factor",
+        "whatsapp",
+        "otp",
+        "one-time-code",
+        "authentication",
+        "filament-multifactor-whatsapp",
+        "evolution-api",
+        "whatsapp-connector"
+    ],
+    "homepage": "https://github.com/jeffersongoncalves/filament-multifactor-whatsapp",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jefferson Gonçalves",
+            "email": "gerson.simao.92@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "filament/filament": "^6.0",
+        "spatie/laravel-package-tools": "^1.14.0",
+        "wallacemartinss/filament-whatsapp-conector": "^2.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.0",
+        "laravel/pint": "^1.21",
+        "orchestra/testbench": "^10.0|^11.0",
+        "pestphp/pest": "^3.0|^4.0",
+        "pestphp/pest-plugin-laravel": "^3.0|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "JeffersonGoncalves\\Filament\\MultiFactorWhatsApp\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "JeffersonGoncalves\\Filament\\MultiFactorWhatsApp\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": "@php ./vendor/bin/testbench package:discover --ansi",
+        "analyse": "vendor/bin/phpstan analyse",
+        "format": "vendor/bin/pint",
+        "test": "vendor/bin/pest"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "phpstan/extension-installer": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "JeffersonGoncalves\\Filament\\MultiFactorWhatsApp\\MultiFactorWhatsAppServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
